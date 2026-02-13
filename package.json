@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/douglassilvaa/NextLevelWeek_2#readme",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "nunjucks": "^3.2.2",
     "sqlite-async": "^1.1.0"
   },
